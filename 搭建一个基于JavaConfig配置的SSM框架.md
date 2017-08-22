@@ -16,8 +16,7 @@
 
 ### > 配置拦截器
 
-## Spring应用上下文的配置
+## 配置Spring应用上下文
 ### 事务配置
-## MyBatis-Spring的配置
-
+## 配置MyBatis-Spring
 
